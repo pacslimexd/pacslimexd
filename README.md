@@ -4,38 +4,36 @@
     <img src="./assets/imgs/BookOfLife.png" alt="Header Image" width="700"/>
 </div>
 
-I am Diego Ángel, and my fascination lies not just in electronics, but in **knowledge itself**. My passions—philosophy, literature, and the art of dialogue—form the foundation of my engineering approach.
+I am Diego Ángel, and my fascination lies not just in electronics, but in **knowledge itself**. My passions are philosophy, literature, and the art of dialogue. I believe they form the firm foundation of my approach in everything.
 
-I believe that everything carries a **story**. Art provides the clarity to see the narratives behind systems, and engineering provides the discipline to tell that story with **integrity and purpose**. My dream is that every project I create does exactly this: Tell a good story.
+Everything carries a **story**. Art provides the clarity to see the narratives behind systems, and engineering provides the discipline to tell that story with **integrity and purpose**. My dream is that every project I create does exactly this: Tell a good story.
 
 > *Let all that you do be done in love* (1 Corinthians 16:14)
 
 ---
 
-## 📖 What chapter am I in?
+## 📖 What chapters am I in?
 
-### 1. Ped Aspera, Ad Astra (BIRDS Program)
+### 1. Per Aspera, Ad Astra (BIRDS-TM Mission)
 
-> **Focus:** **Communication System Development**
+> **Focus:** **Mission Management & Subsystem Integration**
 >
-> I am currently working on the critical communication system for a collaborative research satellite between **Kyutech and Tecnologico de Monterrey** as part of the international BIRDS program.
+> Having completed my research internship at **Kyutech (Japan)**. I am currently supervising the **Camera Payload Development** from Mexico and providing technical advisory for the **COMS/Ground Station** teams, bridging international collaboration between Kyutech and Tecnológico de Monterrey.
 
-### 2. The Synthesis
+### 2. Digital Dream: Design
 
-> **Focus:** **Low-Level Code and Hardware Description Languages (HDL)**
+> **Focus:** **Hardware Description Languages (HDL) & Academic Growth**
 >
-> In my spare time, I am developing **Verilog projects** that bridge the conceptual gap between the digital world and physical hardware structure.
+> In my final semester of **B.S. in Electronics Engineering**, I am designing and instructing an industry-oriented course for 6th-semester students at **ITESM**. My goal is to bridge the gap between academic theory and physical silicon architecture using **Verilog** and **FPGA prototyping**, preparing the next generation of engineers.
 
 ---
 
 ## ⚙️ Interests
 I love the foundational layers of technology:
 
-* **Hardware Design & Signals**
+* **Hardware Design, Digital Design & Signals**
 * **Telecommunications & Network Integrity**
 * **Electronics Design**
-* **HDL (Verilog, VHDL)**
-
 ---
 ## 🤝 Conexión
 
